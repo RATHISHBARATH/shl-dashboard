@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shl-recommender"
+version = "1.0.0"
+description = "Conversational SHL Assessment Recommender"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi==0.115.0",
+    "uvicorn[standard]==0.30.6",
+    "pydantic==2.10.0",
+    "pydantic-settings==2.5.0",
+    "openai==1.51.2",
+    "sentence-transformers==3.1.1",
+    "faiss-cpu==1.13.2",
+    "loguru==0.7.2",
+    "python-dotenv==1.0.1",
+    "httpx==0.27.2",
+    "tenacity==9.0.0",
+    "slowapi==0.1.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.3",
+    "pytest-asyncio==0.24.0",
+    "pytest-cov==5.0.0",
+    "ruff==0.8.2",
+    "mypy==1.13.0",
+    "pre-commit==4.0.1",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+strict = true

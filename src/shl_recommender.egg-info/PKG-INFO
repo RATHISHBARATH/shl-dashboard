@@ -1,0 +1,39 @@
+Metadata-Version: 2.4
+Name: shl-recommender
+Version: 1.0.0
+Summary: Conversational SHL Assessment Recommender
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi==0.115.0
+Requires-Dist: uvicorn[standard]==0.30.6
+Requires-Dist: pydantic==2.10.0
+Requires-Dist: pydantic-settings==2.5.0
+Requires-Dist: openai==1.51.2
+Requires-Dist: sentence-transformers==3.1.1
+Requires-Dist: faiss-cpu==1.13.2
+Requires-Dist: loguru==0.7.2
+Requires-Dist: python-dotenv==1.0.1
+Requires-Dist: httpx==0.27.2
+Requires-Dist: tenacity==9.0.0
+Requires-Dist: slowapi==0.1.9
+Provides-Extra: dev
+Requires-Dist: pytest==8.3.3; extra == "dev"
+Requires-Dist: pytest-asyncio==0.24.0; extra == "dev"
+Requires-Dist: pytest-cov==5.0.0; extra == "dev"
+Requires-Dist: ruff==0.8.2; extra == "dev"
+Requires-Dist: mypy==1.13.0; extra == "dev"
+Requires-Dist: pre-commit==4.0.1; extra == "dev"
+
+# SHL Assessment Recommender
+
+A conversational AI agent that helps hiring managers select the right SHL assessments.
+
+## Features
+- Stateless API with /health and /chat
+- Semantic retrieval over SHL catalog
+- Clarifies vague queries, recommends 1–10 assessments
+- Supports refinements and comparisons
+- Refuses off-topic requests
+
+## Setup
+See the guide for installation and deployment.
